@@ -1,0 +1,47 @@
+{
+  "name": "open-bible-mcp",
+  "version": "0.1.0",
+  "description": "MCP server with open Bible data: public-domain translations (English, Russian), Hebrew and Greek word by word, Strong's lexicon, cross-references, people and places. Works offline, no API key.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "bible",
+    "scripture",
+    "strongs",
+    "hebrew",
+    "greek",
+    "lexicon",
+    "synodal"
+  ],
+  "homepage": "https://github.com/Sherzattv/open-bible-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sherzattv/open-bible-mcp.git"
+  },
+  "bugs": "https://github.com/Sherzattv/open-bible-mcp/issues",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "open-bible-mcp": "src/index.js"
+  },
+  "files": [
+    "src",
+    "data",
+    "DATA-LICENSES.md",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "build:data": "node scripts/build-data.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "snowball-stemmers": "^0.6.0",
+    "zod": "^4.6.7"
+  }
+}
